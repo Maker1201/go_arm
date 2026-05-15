@@ -84,5 +84,7 @@ class ManagerRLEnv(ManagerBasedRLEnv):
         # note: done after reset to get the correct observations for reset envs
         self.obs_buf = self.observation_manager.compute(update_history = True)
 
+        # stash arm reward for logging
+        self.extras["arm_reward"] = self.arm_reward_buf
         # return observations, rewards, resets and extras
-        return self.obs_buf, self.reward_buf, self.arm_reward_buf, self.reset_terminated, self.reset_time_outs, self.extras
+        return self.obs_buf, self.reward_buf, self.reset_terminated, self.reset_time_outs, self.extras

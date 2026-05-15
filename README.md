@@ -73,4 +73,4 @@ python scripts/rsl_rl/play.py --task Isaac-Go2Arm-Flat-Play --num_envs 1
 ```
 
 ## 🙏 Acknowledgments  
-The RL algorithm implementation in this project references the [Deep-Whole-Body-Control](https://github.com/MarkFzp/Deep-Whole-Body-Control) project, for which we extend our sincere gratitude.
+The RL algorithm implementation in this project references the [Deep-Whole-Body-Control](https://github.com/MarkFzp/Deep-Whole-Body-Control) project, for which we extend our sincere gratitude.# go_arm
